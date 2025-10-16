@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./menubar.css">
+    <title>Shehroz website</title>
+</head>
+<body>
+   <header>
+    <nav>
+    <div class="logo">💪 FitnessHub</div>
+    
+<div class="logo">
+
+</div>
+
+
+</div>
+
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="heroSection">
+  <h1>WellCome to MyFitness </h1>
+ 
+  </div>
+  <section class="menu-grid">
+    <div class="menu-item">🏋️ Gym Workouts</div>
+    <div class="menu-item">🥗 Nutrition Plans</div>
+    <div class="menu-item">🧘 Yoga & Meditation</div>
+  </section>
+
+ 
+   <section class="form-section">
+    <h2>Login to FitnessHub</h2>
+    <form class="login-form" id="loginForm">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+      <p class="error-message" id="loginError"></p>
+
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section class="form-section">
+    <h2>Contact Us</h2>
+    <form class="contact-form" id="contactForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="emailContact">Email:</label>
+      <input type="email" id="emailContact" name="emailContact" placeholder="Enter your email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+
+      <p class="error-message" id="contactError"></p>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+      const error = document.getElementById("loginError");
+
+      if (!email || !password) {
+        error.textContent = "⚠️ Please fill in all fields!";
+      } else {
+        error.textContent = "";
+        alert("Login successful!");
+      }
+    });
+
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("emailContact").value;
+      const message = document.getElementById("message").value;
+      const error = document.getElementById("contactError");
+
+      if (!name || !email || !message) {
+        error.textContent = "⚠️ Please complete all fields!";
+      } else {
+        error.textContent = "";
+        alert("Message sent successfully!");
+      }
+    });
+  </script>
+  
+   <div class="blog-grid">
+
+    <header class="header">
+      <h1>🏋️‍♂️ FitnessHub Blog</h1>
+      <p>Your source for fitness tips, workouts & nutrition.</p>
+    </header>
+
+    <aside class="sidebar">
+      <h3>Categories</h3>
+      <ul>
+        <li>Gym Workouts</li>
+        <li>Yoga & Meditation</li>
+        <li>Nutrition</li>
+        <li>Weight Loss</li>
+        <li>Motivation</li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <article>
+        <h2>Top 5 Exercises for Building Strength</h2>
+        <p>Building muscle strength requires a consistent workout plan and proper nutrition. Here are 5 key exercises you should include in your routine...</p>
+        <a href="#">Read More</a>
+      </article>
+
+      <article>
+        <h2>How to Maintain a Balanced Diet</h2>
+        <p>Nutrition is 70% of fitness success. Learn how to plan your meals to achieve your goals faster and stay healthy...</p>
+        <a href="#">Read More</a>
+      </article>
+
+      <article>
+        <h2>Morning Yoga for Beginners</h2>
+        <p>Start your day fresh with easy yoga poses that improve flexibility, calm your mind, and boost energy...</p>
+        <a href="#">Read More</a>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <p>© 2025 FitnessHub | Follow us on 
+        <a href="#">Facebook</a> • <a href="#">Instagram</a> • <a href="#">Twitter</a>
+      </p>
+    </footer>
+
+  </div>
+   <footer>
+    <p>Follow us:</p>
+    <div class="social-icons">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+    </div>
+    <p>© 2025 FitnessHub. All rights reserved.</p>
+  </footer>
+   </header>
+</body>
+</html>
